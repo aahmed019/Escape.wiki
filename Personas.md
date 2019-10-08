@@ -1,1 +1,1 @@
-![ham](https://www.wheaton.edu/media/writing-center/LaurenSchwen200x220.jpg)
+![woamn](https://www.wheaton.edu/media/writing-center/LaurenSchwen200x220.jpg)
