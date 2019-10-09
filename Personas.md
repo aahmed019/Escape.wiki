@@ -1,6 +1,6 @@
 # Jamie Kin
 ### By Ali Ahmed 
-<img align="left" src="https://www.wheaton.edu/media/writing-center/LaurenSchwen200x220.jpg"> 
+<img align="right" src="https://www.wheaton.edu/media/writing-center/LaurenSchwen200x220.jpg"> 
 
 Jamie is a 21 year old College student pursing a masters in Fine Arts at NYU in New York. When Jamie isn't in her dorm room, she's either hanging out with friends, working in an Art gallery, or doing homework with her classmates. Her hobbies are watching Netflix, playing phone games, and going on tinder. Making 50k working in an Art gallery shaves some of the financial burdens that usually comes from living in New York but being a University student still comes with all its stressors. 
 
