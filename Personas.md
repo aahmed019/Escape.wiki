@@ -10,7 +10,8 @@ Jamie struggles to find a more interesting puzzle game for her to pass the time 
 
 # Jeremy
 ### By William Chung
+<img align="left" src="https://i.imgur.com/7lO2IIq.jpg?1"> 
 
 Jeremy is a 29 year old small business owner who runs a small laptop repair shop in the middle of Manhattan in New York City. He is a lover of all things puzzles. All around his office are puzzles and small games that he leaves out for his employees. He believes that keeping the mind engaged is one of the keys to a successful workplace and his favorite way to do that is to share his enjoyment of puzzles. 
 
-Although his business is doing quite well this year, Jeremy notices that there are tensions building up with his employees. Currently, he employs five people in his repair business. 
+Although his business is doing quite well this year, Jeremy notices that there are tensions building up with his employees. With the popularity of his repair shop rising, him and his employees are getting more and more repair orders and he can see that it is taking a toll on his employees which could be bad for his business. In the past, he has brought his employees out to do escape rooms as a way of team building and bonding and it has worked well. He is seeking for new ways of team building. Jeremy wants to use his love of puzzles to bring the Escape Room them closer to home. 
