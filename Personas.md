@@ -8,3 +8,9 @@ A normal day for Jamie usually includes going to class, and then working which c
 
 Jamie struggles to find a more interesting puzzle game for her to pass the time and relieve the stress of school and work. Scrolling through the app store, steam and google doesn't yield any new interesting puzzle game for Jamie to enjoy. The lack of a new creative puzzle game could lead Jamie to a Netflix addiction and boredom. 
 
+# Jeremy
+### By William Chung
+
+Jeremy is a 29 year old small business owner who runs a small laptop repair shop in the middle of Manhattan in New York City. He is a lover of all things puzzles. All around his office are puzzles and small games that he leaves out for his employees. He believes that keeping the mind engaged is one of the keys to a successful workplace and his favorite way to do that is to share his enjoyment of puzzles. 
+
+Although his business is doing quite well this year, Jeremy notices that there are tensions building up with his employees. Currently, he employs five people in his repair business. 
