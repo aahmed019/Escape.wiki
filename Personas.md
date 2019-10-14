@@ -8,7 +8,7 @@ A normal day for Jamie usually includes going to class, and then working which c
 
 Jamie struggles to find a more interesting puzzle game for her to pass the time and relieve the stress of school and work. Scrolling through the app store, steam and google doesn't yield any new interesting puzzle game for Jamie to enjoy. The lack of a new creative puzzle game could lead Jamie to a Netflix addiction and boredom. 
 
-# Jeremy
+# Jeremy Pierce
 ### By William Chung
 <img align="left" src="https://i.imgur.com/7lO2IIq.jpg?1"> 
 
