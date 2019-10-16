@@ -5,8 +5,11 @@
 4. Provides a community of escape room players
 5. Helps escape room companies generate more revenue, give special offers, listings and promotions
 # Customer Relationships
-1. Active communication with users and escape rooms
-2. Building a community and responding to issues
+1. Advertise to escape room forums and the app store
+2. We will keep customers with: 
+    * Active communication with users and escape rooms
+    * Building a community and responding to issues
+    * Allowing users to create custom games that they can share and player
 # Customer Segments
 1. Teens and adults who are willing to participate and organize escape room games for their group or company.
 2. Escape room and puzzle enthusiasts
