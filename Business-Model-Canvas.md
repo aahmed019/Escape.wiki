@@ -9,6 +9,8 @@
 2. Building a community and responding to issues
 # Customer Segments
 1. Teens and adults who are willing to participate and organize escape room games for their group or company.
+2. Escape room and puzzle enthusiasts
+3. Escape room companies/startups
 # Revenue Streams
 1. Subscription Model: with price as low as $1/month/member
 2. Website advertisements
