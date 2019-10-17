@@ -1,4 +1,4 @@
-# Ali Ahmed (Escapists are users)
+# Escapists are users
 
 1) As an Escapist I want to be able to play the puzzles so that I can enjoy myself.
 2) As an Escapist I want to be able to create puzzles of my own so that others can enjoy my content.
@@ -11,7 +11,7 @@
 9) As an Escapist I want to be able to see if my friends are online.
 10) As an Escapist I want a profile page so that I can check my own stats and friends can check as well.
 
-# Lam (Moderators are Admins)
+# Moderators are Admins
 1) As a Moderator I want to be able to ban/ send warning to user when they violate the code of conducts so that we can maintain a healthy environment.
 2) As a Moderator I want be able to remove / edit the content of a user’s review about a specific escape room if it’s a harassment / spam / advertisement / politic topics (anything that not related to the theme of that escape room) so that our review system will reflect only the quality of an escape room also let the creator know and adjust it (if needed).
 3) As a Moderator I want to be able to review the content of an escape room if it violates any code of conducts so that we can provide the best escape room to the most suitable customers.
@@ -23,7 +23,7 @@
 9) As a Moderator I want to be able to set VIP user/creator who has donated to us so that they can feel special for doing so.
 10) As a Moderator I want to manage blacklist which contains sensitive words so that users/creators won’t exploit it to insult/harass/… other users.
 
-# William Chung (Game Creators are users)
+# Game Creators are users
 1) As a Game Creator I want to be able to create puzzle games set in a location of my choosing so that I can create unique games.
 2) As a Game Creator I want to be able to add features to my games so that I expand my game.
 3) As a Game Creator I want to be able to mark certain locations on the map so the players will know where to go.
