@@ -15,3 +15,15 @@ Jamie struggles to find a more interesting puzzle game for her to pass the time 
 Jeremy is a 29 year old small business owner who runs a small laptop repair shop in the middle of Manhattan in New York City. He is a lover of all things puzzles. All around his office are puzzles and small games that he leaves out for his employees. He believes that keeping the mind engaged is one of the keys to a successful workplace and his favorite way to do that is to share his enjoyment of puzzles. 
 
 Although his business is doing quite well this year, Jeremy notices that there are tensions building up with his employees. With the popularity of his repair shop rising, him and his employees are getting more and more repair orders and he can see that it is taking a toll on his employees which could be bad for his business. In the past, he has brought his employees out to do escape rooms as a way of team building and bonding and it has worked well. He is seeking for new ways of team building. Jeremy wants to use his love of puzzles to bring the Escape Room them closer to home. 
+
+# Karen Lin
+### By Yifang He
+
+<img align="right" src="https://i.imgur.com/BQZ6rj4.png?1"> 
+
+Karen is a 22 years old new graduated student, currently working on a accounting company in Manhattan.
+which can make 40k per year. As a Newyorker, she spend a lot of time on daily traffic commute, which makes 
+her very exhausted. she likes outdoor activity very much, because that can make her full with energy.
+Since she is working, she feels like there is no time let her to play with her friends.
+
+when she was a student, she plays a lot of game with her friends, like escape room. which that can build up a strong relationship with her friends. But right now, she does not have much time to do these kind of activity. she is looking for a game that can help people to gain their social relationship and do some more outdoor activity.
