@@ -34,3 +34,12 @@
 8) As a game creator I want to get feedback from the players so I can fix bugs and/or improve my game.
 9) As a game creator I want to be able to share my game within the app so I can get players.
 10) As a game creator I want the players to be able to only input answers when they are in the range of the location so that they do not randomly guess and/or cheat.
+
+# Guest user
+
+1) As a Guest user I want to be able to register to be an ordinary user so I can use more feature.
+2) As a Guest user I want to be able to try some games so I can decide whether or not become a ordinary user
+3) As a Guest user I want to be able to leave comments as visitor so other people can see my opinion.
+4) As a Guest user I want to be able to visit home page or other pages so I can check what is this website about.
+5) As a Guest user I want to be able to temporary pause/save my game whenever browser is not closed so I might 
+play later.
