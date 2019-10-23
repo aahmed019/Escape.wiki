@@ -1,15 +1,15 @@
-# Escapists are Users
+# _**Escapist**_
 
-1) As an Escapist I want to be able to play the puzzles so that I can enjoy myself.
-2) As an Escapist I want to be able to see the rating of a puzzle before I play it.
-3) As an Admin I want to be able to ban players who cheat the puzzles.
-4) As an Escapist I want to be able to solve puzzles with friends so that we can play together.
-5) As an Escapist I would like to be able to see the progress of friends so that I can have bragging rights.
-6) As an Escapist I want to earn points from solving puzzles to fill the whole in my heart.
-7) As an Admin, I want to user hours by dates to better establish usual game activity.
-8) As an Escapist I want to be able to report bugs so that admins can remove it. 
-9) As an Escapist I want to be able to see if my friends are online.
-10) As an Escapist I want a profile page so that I can check my own stats and friends can check as well.
+1) As an **Escapist** I want to be able to **play the puzzles** so that **I can enjoy myself.**
+2) As an **Escapist** I want to be able to **see the rating of a puzzle before I play it** so **I know if I should play it.**
+3) As an **Escapist** I want to **read a story about the puzzle** so that **I can better connect to the puzzle I'm playing.**
+4) As an **Escapist** I want to be able to **solve puzzles with friends** so that **we can play together.**
+5) As an **Escapist** I would like to be able to **see the progress of friends puzzle completion** so that **I can have bragging rights.**
+6) As an **Escapist** I want to **earn points from solving puzzles** so that **I can fill the void in my heart.**
+7) As an **Escapist** I want to **see previews of the games** so that **I can know the game style before playing.** 
+8) As an **Escapist** I want to be able to **report bugs** so that **admins can remove it.** 
+9) As an **Escapist** I want to be able to see **if my friends are online.**
+10) As an **Escapist** I want a **profile page** so that **I can check my own stats and friends can check as well.**
 
 # _**Admin**_
 1. As **an Admin** I want to be able **to ban / send warning to users when they try to exploit / attack the system** so that **the application can operate normally to other users.**
@@ -22,6 +22,7 @@
 8. As **an Admin** I want to be able to **check general statistics of each game** so that **we can provide suitable Ads for them** 😄
 9. As **an Admin** I want to **have a system let the customers report bugs they found during the game/ browsing** so that **we can response quickly and provide a fix**. 
 10. As **an Admin** I want to be able to **let the customer to donate money to specific creator they like** so that **it can motivate him/her to do better at their job.**
+11. As **an Admin** I want to be able to **see user hours by dates** so I can better **establish usual game activity.**
 
 # Game Creators are Moderators
 1) As a game creator I want to be able to create puzzle games set in a location of my choosing so that I can create unique games.
