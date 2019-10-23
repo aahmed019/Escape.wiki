@@ -24,7 +24,7 @@
 10. As **an Admin** I want to be able to **let the customer to donate money to specific creator they like** so that **it can motivate him/her to do better at their job.**
 11. As **an Admin** I want to be able to **see user hours by dates** so I can better **establish usual game activity.**
 
-# Game Creators are Moderators
+# _**Game Creators are Moderators**_
 1) As a game creator I want to be able to create puzzle games set in a location of my choosing so that I can create unique games.
 2) As a game creator I want to be able to add features to my games so that I expand my game.
 3) As a game creator I want to be able to mark certain locations on the map so the players will know where to go.
