@@ -25,16 +25,16 @@
 11. As **an Admin** I want to be able to **see user hours by dates** so I can better **establish usual game activity.**
 
 # _**Game Creators are Moderators**_
-1) As a game creator I want to be able to create puzzle games set in a location of my choosing so that I can create unique games.
-2) As a game creator I want to be able to add features to my games so that I expand my game.
-3) As a game creator I want to be able to mark certain locations on the map so the players will know where to go.
-4) As a game creator I want the player to be able to access some sort of navigation app so that they can get to the correct location.
-5) As a game creator I want to be able to give players hints if they are stuck so that they can progress further into the game.
-6) As a game creator I want to award players with points so that they have an incentive to continue playing.
-7) As a game creator I want to be able to password protect my games so that I can restrict who has access to my games.
-8) As a game creator I want to get feedback from the players so I can fix bugs and/or improve my game.
-9) As a game creator I want to be able to share my game within the app so I can get players.
-10) As a game creator I want the players to be able to only input answers when they are in the range of the location so that they do not randomly guess and/or cheat.
+1) As **a game creator** I want to be able to **create puzzle games set in a location of my choosing** so that **I can create unique games.**
+2) As **a game creator** I want to be able to **add features to my games** so that **I expand my game.**
+3) As **a game creator** I want to be able to **mark certain locations on the map** so **the players will know where to go.**
+4) As **a game creator**I want the player to be able to **access some sort of navigation app** so that **they can get to the correct location.**
+5) As **a game creator** I want to be able to **give players hints if they are stuck** so that **they can progress further into the game.**
+6) As **a game creator** I want to **award players with points** so that **they have an incentive to continue playing.**
+7) As **a game creator** I want to **be able to password protect my games** so that **I can restrict who has access to my games.**
+8) As **a game creator** I want to **get feedback from the players** so **I can fix bugs and/or improve my game.**
+9) As **a game creator** I want to be able to **share my game within the app** so **I can get players.**
+10) As **a game creator** I want **the players to be able to only input answers when they are in the range of the location** so that **they do not randomly guess and/or cheat.**
 
 # _**Guest User**_
 1. As **a Guest user** I want to be able to **register to be an ordinary user** so that **I can try all different games with my friends**.
