@@ -13,3 +13,9 @@
 # Game Page Wireframes
 ### Question with image puzzle
 ![game-wireframe](https://user-images.githubusercontent.com/15526256/68065278-4705d200-fcfd-11e9-9c15-9a34117896f1.png)
+<br>
+### Number Combination puzzle
+![game-wireframe-numbers](https://user-images.githubusercontent.com/15526256/68065293-6bfa4500-fcfd-11e9-9784-c349c57ff467.png)
+<br>
+### Riddles/Math puzzle
+![game-wireframe-riddles-math](https://user-images.githubusercontent.com/15526256/68065294-6e5c9f00-fcfd-11e9-810d-390d4073a4fd.png)
