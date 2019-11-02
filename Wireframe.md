@@ -12,4 +12,4 @@
 
 # Game Page Wireframes
 ### Question with image puzzle
-![question-puzzle]
+![game-wireframe](https://user-images.githubusercontent.com/15526256/68065278-4705d200-fcfd-11e9-9c15-9a34117896f1.png)
