@@ -9,3 +9,7 @@
 <br>
 ### **Footer of the Front Page**
 ![footer](https://user-images.githubusercontent.com/47982551/67132554-2b67db00-f1d7-11e9-8c31-bf4cc4ea8cc5.jpg)
+
+# Game Page Wireframes
+### Question with image puzzle
+![question-puzzle]
