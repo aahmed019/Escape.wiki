@@ -19,3 +19,7 @@
 <br>
 ### Riddles/Math puzzle
 ![game-wireframe-riddles-math](https://user-images.githubusercontent.com/15526256/68065294-6e5c9f00-fcfd-11e9-810d-390d4073a4fd.png)
+### Game Over
+![game-wireframe-gameover (1)](https://user-images.githubusercontent.com/15526256/68080263-1cd01500-fdce-11e9-9841-b999e7a44e15.png)
+
+
