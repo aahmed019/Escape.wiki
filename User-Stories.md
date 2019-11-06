@@ -25,8 +25,7 @@
 7. As **an Admin** I want to **manage blacklist which contains sensitive words** so that **users won’t use it to insult/harass/… other users.**
 8. As **an Admin** I want to be able to **check general statistics of each game** so that **we can provide suitable Ads for them** 😄
 9. As **an Admin** I want to **have a system let the customers report bugs they found during the game/ browsing** so that **we can response quickly and provide a fix**. 
-10. As **an Admin** I want to be able to **let the customer to donate money to specific creator they like** so that **it can motivate him/her to do better at their job.**
-11. As **an Admin** I want to be able to **see user hours by dates** so I can better **establish usual game activity.**
+10. As **an Admin** I want to be able to **see user hours by dates** so I can better **establish usual game activity.**
 
 # _**Game Creators are Moderators**_
 1) As **a game creator** I want to be able to **create puzzle games set in a location of my choosing** so that **I can create unique games.**
