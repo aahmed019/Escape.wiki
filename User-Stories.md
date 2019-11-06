@@ -10,7 +10,11 @@
 8) As an **Escapist** I want to be able to **report bugs** so that **admins can remove it.** 
 9) As an **Escapist** I want to be able to see **if my friends are online.**
 10) As an **Escapist** I want a **profile page** so that **I can check my own stats and friends can check as well.**
-
+11) As an **Escapist** I want to be able to **see the amount of time I have left** so **I can see how I am progressing.**
+12) As an **Escapist** I want to **solve different types of puzzles** so **things do not get repetitive.**
+13) As an **Escapist** I want to **see a page congratulating me on winning** so **I can feel great about myself.**
+14) As an **Escapist** I want to **see a loser page** so **I know the game has ended and I have lost.**
+15) AS an **Escapist** I want to be able to **ask for hints** so that **I can progress if I get stuck on a puzzle**.
 # _**Admin**_
 1. As **an Admin** I want to be able **to ban / send warning to users when they try to exploit / attack the system** so that **the application can operate normally to other users.**
 2. As **an Admin** I want to be able **to remove / edit the content of a user’s review about a specific escape room if it’s a harassment / spam / advertisement / politic topics (anything that not related to the theme of that escape room)** so that **our review system will reflect only the quality of an escape room also let the creator know and adjust it (if needed)**.
