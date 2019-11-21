@@ -17,7 +17,7 @@
 9. `Players`: `Map{Capacity}`
 * List of current players in the game
 10. `Total_Questions`: `Number!`
-*Number of questions going to be in the game
+* Number of questions going to be in the game
 11. `Total_Hints`: `Number!`
 * Number of hints player allowed to use
 12. `Hints`: `Map{Total_Questions}!`
