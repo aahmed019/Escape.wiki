@@ -1,3 +1,4 @@
+## Schema
 ```
 type Game @model {
   id: ID!			#ID of game	
@@ -22,3 +23,80 @@ type Game @model {
   AidStuffs: [String]						#Aid stuffs for different type of answer
 }
 ```
+
+## List of Queries / Mutations/ Subscriptions
+```
+mutation newGame{
+  createGame(input:{
+    id:1,
+    Title:"Math Elementary Level",
+    Thumbnail:"#",
+    Location:"CCNY",
+    Difficulty: 3,
+    Capacity: 10,
+    Story:"Math is difficult regard your level of eudcation",
+    Players:["user1","user2"],
+    Total_Questions:3,
+    Total_Hints: 2,
+    Questions:[
+      "What is 1+1?",
+      "What is 2+2?",
+      "What is 3+3?"
+    ],
+    Hints:[
+      "Use your damn calculator",
+      "Use your damn calculator",
+      "Use your damn calculator"
+    ],
+    AnswerType:[
+      "Type",
+      "Number",
+      "Type"
+    ],
+    Answer:[
+      "2","4","6"
+    ]
+  }){
+    id
+    Title
+    Location
+    Difficulty
+    Story
+    Questions
+    Answer
+  }
+}
+
+mutation editGame{
+  updateGame(input:{
+    id:1,
+    Questions:[
+      "1 + 1 = ?",
+      "2 + 2 = ?",
+      "3 + 3 = ?",
+    ]
+  }){
+    id
+    Title
+    Location
+    Difficulty
+    Story
+    Questions
+    Answer
+  }
+  
+}
+
+query listGames{
+  listGames(limit: 5){
+    items{
+      id
+      Title
+      Location
+      Difficulty
+      Story
+      Questions
+      Answer
+    }
+  }
+}
