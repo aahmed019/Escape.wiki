@@ -27,3 +27,10 @@ her very exhausted. she likes outdoor activity very much, because that can make 
 Since she is working, she feels like there is no time let her to play with her friends.
 
 when she was a student, she plays a lot of game with her friends, like escape room. which that can build up a strong relationship with her friends. But right now, she does not have much time to do these kind of activity. she is looking for a game that can help people to gain their social relationship and do some more outdoor activity.
+
+# Kim Nguyen
+### By Lam Tran
+![Kim](https://i.gyazo.com/dfd714a646e8c8b0ba54ef199d72e4c3.png)
+
+Kim is a 25 years old office worker in New York. Her dream is to be a freelancer one day. Her hobby is to "solve problems" or playing mind games. Escape Room is one of her favorite place to go to with her friends in weekends. 
+To her office work is boring, during her free time she gathers her friends and play an escape game. Over years, she has tried almost all the escape room in her area and want to experience something new, and more challenging. Now she wants to use her experience, and knowledge to build her own Escape version.
