@@ -18,7 +18,7 @@ When user go to /game:
 
 - With all the states ready locally, the app will now render the selected game content and display it to user as below:
 
-  1. ![image-20191205010033052](C:\Users\lamtr\AppData\Roaming\Typora\typora-user-images\image-20191205010033052.png)
+  1. ![image-20191205010033052](https://i.gyazo.com/b066645fe92fc621190c3e871a553886.png)
   2. There is a `Play` button in the bottom of the page, if user are within radius of starting location, it will procced to next step, otherwise they have to find the right position. (With indicator of how far away they are from destination showed above the button)
   3. Once started:
      1.  `updateGame` is called to update new info of `Players` (list of players inside game) + `Capacity` (current - 1) (When it reaches 0, no more players can join)
