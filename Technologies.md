@@ -1,12 +1,12 @@
-# Stack
+# Full-Stack Information
 ### Frontend:
 - HTML, CSS, Javascript (React)
 
 ### Backend:
 - Certificate Generator: **AWS Amplify**
 - Authentication: **Auth0 / Amazon Cognito**
-- Database: **Amazon DynamoDB**
-- API Services: **AWS Appsync** 
+- Database: **Amazon DynamoDB** (NoSQL)
+- API Services: **AWS Appsync** (GraphQL)
 
 ### Dependencies:
 - `material-ui/icons ^ 4.5.1`:
@@ -18,7 +18,7 @@
 - `emailjs-com ^ 2.4.1`:
 - `enzyme-adapter-react-16 ^ 1.15.1`:
 - `graphql-tag ^ 2.10.1`: To setup schema and API to communicate with backend
-- `jest ^ 24.9.0: 
+- `jest ^ 24.9.0`: 
 - `material-ui`: 
 - `navbar ^ 2.1.0`: 
 - `react ^ 16.11.0`: To use react to developer frontend.
