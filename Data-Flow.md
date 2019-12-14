@@ -1,4 +1,5 @@
-When user go to /game:
+## Game Component
+When user go to `/game`:
 
 - `componentDidMount` is called:
 
@@ -47,5 +48,40 @@ When user go to /game:
     - `createReview`/`updateReview` is called to create/update review of a game
     - `gameUpdate` is also called to update new value for `Average_Rating` and `Review_Count`(current +1) 
 
-  
 
+## Edit Game Component
+* When an admin choose to edit a game:
+  * The `id` of the game is passed to `editGame.js` component
+  * Inside this component:
+    * The `id` is used to query data from backend.
+    * Then data will be stored inside states of this component
+    * With those information, the component is ready to render the edit game page:
+    * ![editGame](https://i.gyazo.com/902c64145d8825e33359e30fed847731.png)
+    * In this page, admin can change basic information of the game, and then they are moved to `editQuestions.js` page:
+      * If they choose to decrease number of question, the previous questions still be kept inside the DB.
+      * If they choose to increase number of question by `n`, then `n` questions will be added in the end. 
+    * The `editQuestions` component receives list of all `Question` + `editAtQuestion`(to indicate which question they are editing):
+      *  ![editQuestions.js](https://i.gyazo.com/c4cb6fef6c8508609aa77ea439eafe6b.png)
+
+
+## Create New Game Component
+* When an admin go to `/cc` page to create new game:
+  * He/she first will be requested to enter basic information of the game. (There is no save button to save current progress)
+  * ![create_new_game](https://i.gyazo.com/68c4c13a2770e327f2fc167deb2ff145.png)
+  * After that they will be moved to the `createQuestion` page, in which they are required to fill in the form `Total_Questions` times that they have entered earlier.
+  * ![create_question](https://i.gyazo.com/9bfe021e11ce8896b237c7c3e25117e6.png)
+
+
+## Delete Game Component
+* On click, the mutation `deleteGame` with `id` of the game will be sent to server and it will delete:
+  * All questions connected to that game.
+  * All reviews connected to that game.
+  * All record of users connected to that game. 
+
+
+## User Profile Component
+* When a user go to his/her profile page at `/profile` when logged in:
+  * If the user has not created any profile, a form will be rendered and the user have to fill out:
+  * ![add profile](https://i.gyazo.com/2af06b1330077791f957cc186db66ecc.png)
+  * Once the information is updated it will be displayed as below:
+  * ![profile_page](https://i.gyazo.com/3a5d18b33f203ae5ab806238f07b4dbd.png)
