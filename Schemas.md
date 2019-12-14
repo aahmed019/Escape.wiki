@@ -1,4 +1,4 @@
-## Schema
+## Schema for Game Object
 ```
 type Game @model {
   id: ID!			                                          # ID of this game	
@@ -25,8 +25,9 @@ type Game @model {
   Aid_Stuffs: [String]                                                    # Additional Information(saved for future expansion)
   Record: [Record] @connection(name:"gameRecord")			  # To record username + time spent for this game
 }
-
-
+```
+## Schema for Question Object
+```
 type Question @model{
   id: ID!                                                                 # ID of question
   game: Game  @connection(name:"GamePlay")                                # ID of game this question belongs to
@@ -42,7 +43,9 @@ type Question @model{
   Answer_Aid3: [String]                                                   # For special type of answer                          
   Hint: String!                                                           # When they don't know the answer
 }
-
+```
+## Schema for Review Object
+```
 type Review @model{
   id: ID!                                                                 # ID of the review
   game: Game @connection(name:"GamePlay")                                 # ID of game this review belongs to
@@ -50,7 +53,10 @@ type Review @model{
   review: String!                                                         # Content of the review
   username: String!                                                       # Name of user who submitted the review
 }
+```
 
+## Schema for User Profile Object
+```
 type UserProfile @model {
   id: ID!                                                                 # SUB (unique identifier) of the user
   Username: String!                                                       # Username of user
@@ -60,7 +66,9 @@ type UserProfile @model {
   isAdmin: Boolean                                                        # Check if this user belongs to admin group
   record: Record @connection(name:"gameRecord")                           # ID of record of game this user has finished
 }
-
+```
+## Schema for Record Object
+```
 type Record @model{
   id: ID!                                                                 # ID of the record 
   game: Game @connection(name:"gameRecord")                               # ID of the game this record belongs to
