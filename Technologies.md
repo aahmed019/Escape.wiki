@@ -1,12 +1,15 @@
-# Full-Stack Information
-### Frontend:
-- HTML, CSS, Javascript (React)
+# JAM Stack Information
+### Javascript
+- React
 
-### Backend:
+### API(s)
 - Certificate Generator: **AWS Amplify**
 - Authentication: **Auth0 / Amazon Cognito**
 - Database: **Amazon DynamoDB** (NoSQL)
 - API Services: **AWS Appsync** (GraphQL)
+
+### Markup:
+- Webpack
 
 ### Dependencies:
 - `material-ui/icons ^ 4.5.1`:
