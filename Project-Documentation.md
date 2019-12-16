@@ -9,9 +9,9 @@
 
 4. [The game schema](https://github.com/aahmed019/CSC473-Project/wiki/Game-Schema) shows how what are the variable names for the tables in the backend.
 
-5. Tech stack
+5. [Tech](https://github.com/aahmed019/CSC473-Project/wiki/Technologies) stack
 
-6. geolocation
+6. Geolocation
 
 
 Currently, checking the issues will only show what is left to be done, additional issues are going to be added as this project is still in development.
